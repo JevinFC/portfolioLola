@@ -173,5 +173,6 @@ export const objetVideo = (video: { title: string; description: string; url: str
   uploadDate: dateMiseEnLigne(video.url),
   inLanguage: "fr-FR",
   url: absolu(`/videos/${video.slug}`),
-  creator: { "@id": ID_LOLA, "@type": "Person", name: "Lola Gauchy" },
+  // Google ne suit pas l'@id vers la fiche complète de Lola (accueil, À propos) : l'url doit être là
+  creator: { "@id": ID_LOLA, "@type": "Person", name: "Lola Gauchy", url: SITE_URL },
 });
